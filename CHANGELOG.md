@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.14-beta.0] - 2026-12-08
+
+### Added
+
+- enhance refreshModel to update entity table names without overriding existing mappings
+
 ## [0.1.13] - 2026-10-27
 
 ### Maintenance
